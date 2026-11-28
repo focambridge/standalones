@@ -11,9 +11,9 @@ Uses Stull's (2011) empirical approximation:
 Valid roughly for RH 5-99% and T -20C to 50C at sea level pressure.
 
 Usage:
-    python3 wet_bulb.py                  # interactive prompts
-    python3 wet_bulb.py 38 40            # temp_C humidity_pct as args
-    python3 wet_bulb.py --f 100 40       # pass temp in Fahrenheit
+    python3 wetbulb.py                  # interactive prompts
+    python3 wetbulb.py 38 40            # temp_C humidity_pct as args
+    python3 wetbulb.py --f 100 40       # pass temp in Fahrenheit
 """
 
 import sys
@@ -83,7 +83,7 @@ def main():
         unit = "Fahrenheit" if args.f else "Celsius"
         try:
             temp = float(input(f"Highest Dry bulb temperature ({unit}): ").strip())
-            rh = float(input("Dew Point (%): ").strip())
+            rh = float(input("Relative humidity (%): ").strip())
         except ValueError:
             sys.exit("Error: please enter numeric values.")
     else:
